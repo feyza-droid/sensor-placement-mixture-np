@@ -1,0 +1,35 @@
+seed: 42
+
+num_epochs: 400
+lr: 8e-5
+
+internal_grid:
+  H: 168
+  W: 184
+
+batch_size: 1 # train and validation batch_size
+test_batch_size: 1
+
+encoder_bandwidth: 0.003378378 # taken from DeepSensor library
+decoder_bandwidth:  0.006756757 # taken from DeepSensor library
+epsilon: 1e-5
+
+normalize: True
+max_norm: 1.0
+
+num_train_task: 9496
+num_validation_task: 1096
+num_test_task: 730
+
+Nc_train_range: [5, 500] # min 0, max 19938 #start inclusive, end exclusive
+Nc_validation_range: [5, 500] # min 0, max 19938 #start inclusive, end exclusive
+Nc_test_range: [0, 11] # min 0, max 19938 #start inclusive, end exclusive
+
+# special to sst, not used in mnist
+all_data_range: ["1993-01-01", "2023-12-31"]
+train_range: ["1993-01-01", "2018-12-31"] # 26 years * 365 days = 9490 days + 6 days = 9496 days
+validation_range:  ["2019-01-01", "2021-12-31"] # 3 years * 365 days = 1095 days + 1 day = 1096 days
+test_range: ["2022-01-01", "2023-12-31"] # 2 years * 365 days = 730 days
+
+latitude_range: [53.0, 58.0]
+longitude_range: [9.0, 14.0]

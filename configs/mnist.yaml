@@ -1,0 +1,26 @@
+seed: 42
+
+num_epochs: 80 # TODO: this is too much for mnist. because model quickly overfits
+lr: 8e-5
+
+internal_grid:
+  H: 56
+  W: 56
+
+batch_size: 1 # train and validation batch_size
+test_batch_size: 1
+
+encoder_bandwidth: 1.0
+decoder_bandwidth: 1.0
+epsilon: 1e-5
+
+normalize: True
+max_norm: 1.0
+
+num_train_task: 50_000 # max 60_000
+num_validation_task: 10_000 # max 60_000 - num_train_task
+num_test_task: 10_000 # max 10000, i pick from predefined test set of mnist
+
+Nc_train_range: [5, 50] # min 0, max 784 #start inclusive, end exclusive
+Nc_validation_range: [5, 50] # min 0, max 784 #start inclusive, end exclusive
+Nc_test_range: [0, 11] # min 0, max 784 #start inclusive, end exclusive # 78 is almost 10% of all pixels

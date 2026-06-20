@@ -1,0 +1,9 @@
+__pycache__/
+datasets/
+experiments/
+logs/
+run.sh
+*.txt
+*.out
+*.log
+*.png
